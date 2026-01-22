@@ -1,0 +1,8 @@
+{
+  "name": "JDL Entrepreneurship Center Scheduler - VSU",
+  "description": "A professional appointment booking and resource management system for the JDL Entrepreneurship Center at Valdosta State University, featuring an AI-powered startup advisor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
